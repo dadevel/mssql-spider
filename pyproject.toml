@@ -1,12 +1,10 @@
 [project]
 name = "mssqlmap"
-version = "0.6.7"
+version = "0.6.8"
 description = ""
-authors = [{name = "dadevel",email = "dadevel@disroot.org"}]
 license = "MIT"
 readme = "README.md"
-requires-python = ">=3.11"
-packages = [{include = "mssqlmap"}]
+requires-python = ">=3.12"
 dependencies = [
     "impacket>=0.13.1",
     "pydantic>=2.14.1",
@@ -21,5 +19,5 @@ mssql-spider = "mssqlmap.spider:main"
 mssql-spray = "mssqlmap.spray:main"
 
 [build-system]
-requires = ["uv_build>=0.11.18,<0.14"]
+requires = ["uv_build>=0.13.15,<0.14.0"]
 build-backend = "uv_build"
